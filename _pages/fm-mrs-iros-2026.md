@@ -190,6 +190,28 @@ description:
   color: #666;
   margin-top: 0.15rem;
 }
+.paper-list .paper-links {
+  display: block;
+  margin-top: 0.4rem;
+}
+.paper-list .paper-links a {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.1rem 0.65rem;
+  margin-right: 0.4rem;
+  border: 1px solid #c7d2e0;
+  border-radius: 20px;
+  color: #0f3460;
+  text-decoration: none;
+}
+.paper-list .paper-links a:hover {
+  background: #0f3460;
+  border-color: #0f3460;
+  color: #fff;
+  text-decoration: none;
+}
 .cfp-box {
   background: #f0f5ff;
   border-left: 4px solid #0f3460;
@@ -223,6 +245,17 @@ html[data-theme='dark'] .organizer-card .org-name a {
 }
 html[data-theme='dark'] .paper-list .paper-authors {
   color: #9aa7b4;              /* #666 on the dark page bg is unreadable */
+}
+/* Pill links sit on the dark page bg, not a light card -> navy/grey borders
+   vanish and the theme's cyan link colour clashes. Repaint both explicitly. */
+html[data-theme='dark'] .paper-list .paper-links a {
+  border-color: #3a4a5c;
+  color: #a8d8ea;
+}
+html[data-theme='dark'] .paper-list .paper-links a:hover {
+  background: #a8d8ea;
+  border-color: #a8d8ea;
+  color: #16213e;
 }
 html[data-theme='dark'] .schedule-table td {
   background: #f9f9f9;
@@ -378,47 +411,86 @@ html[data-theme='dark'] .schedule-table tr:nth-child(even) td {
 <!-- Accepted Papers -->
 <div class="ws-section">
   <h2>Accepted Papers</h2>
-  <p>Ten papers were accepted to the workshop. Each is presented as a 2-minute lightning talk during the Contributed Spotlight session, followed by a poster during the coffee break. Papers are available on <a href="https://openreview.net/group?id=IEEE.org/IROS/2026/Workshop/FM-MRS" target="_blank">OpenReview</a>.</p>
+  <p>Ten papers were accepted to the workshop. Each is presented as a 2-minute lightning talk during the Contributed Spotlight session, followed by a poster during the coffee break. Papers and lightning-talk slides are linked below. Submissions are also available on <a href="https://openreview.net/group?id=IEEE.org/IROS/2026/Workshop/FM-MRS" target="_blank">OpenReview</a>.</p>
   <ol class="paper-list">
       <li>
         <span class="paper-title">Risk-Bounded Language-to-Task Allocation: A Conformal Prediction Framework for Heterogeneous Robot Teams</span>
         <span class="paper-authors">Shivum Telang</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/risk-bounded-language-to-task-allocation.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/risk-bounded-language-to-task-allocation.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">Physical Agentic AI: An Architecture for Orchestrating a Robot Crew with LLMs</span>
         <span class="paper-authors">Xinyuan Liu, Eren Sadikoglu, Riana Chatterjee, Ransalu Senanayake</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/physical-agentic-ai.pdf' | relative_url }}" target="_blank">PDF</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">Evaluating Social Reasoning in Embodied Vision-Language Models</span>
         <span class="paper-authors">Daniel Weiner, Raj Korpan</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/evaluating-social-reasoning.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/evaluating-social-reasoning.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">LLM-Guided Adaptive Auction Coordination for Multi-Autonomous Trucks Under Non-Nominal Logistics Yard Conditions</span>
         <span class="paper-authors">Seongju Jang, Jiayi Qiu, Meng Xu, SangHyun Lee</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/llm-guided-adaptive-auction.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/llm-guided-adaptive-auction.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">Multi-Robot Formation Coordination with Verified Agentic LLM Planning</span>
         <span class="paper-authors">Jinyuan Zhang, Yuwei Wu, Guangyao Shi, Jonathan Diller, Gaurav S. Sukhatme, Vijay Kumar</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/multi-robot-formation-coordination.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/multi-robot-formation-coordination.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">PIP-LLM: Integrating PDDL-Integer Programming with LLMs for Coordinating Multi-Robot Teams Using Natural Language</span>
         <span class="paper-authors">Guangyao Shi, Yuwei Wu, Vijay Kumar, Gaurav S. Sukhatme</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/pip-llm.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/pip-llm.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">NeuroMesh: A Unified Neural Inference Framework for Decentralized Multi-Robot Collaboration</span>
         <span class="paper-authors">Yang Zhou, Yash Shetye, Long Quang, Devon Super, Jesse Milzman, Manohari Goarin, Aditya Azad, Devang Sunil Dhake, Jeffrey Mao, Carlos Nieto-Granda, Giuseppe Loianno</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/neuromesh.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/neuromesh.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">TriPlane-WAM: A Multi-Robot World Action Model with Shared Tri-Plane Workspace</span>
         <span class="paper-authors">Guoning Wu, Zijian Cai, Yuhang Zhang, Ying Liu, Yongbin Zheng</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/triplane-wam.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/triplane-wam.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">Interactive Grounding for Multi-Robot Coordination using Affordance-Based Hypergraphs</span>
         <span class="paper-authors">Noah Boehme, Geoffrey Hollinger</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/interactive-grounding.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/interactive-grounding.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
       <li>
         <span class="paper-title">Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning</span>
         <span class="paper-authors">Vivek Khatana, Zijian Song, Naira Hovakimyan, Petros G. Voulgaris</span>
+        <span class="paper-links">
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/papers/verifier-mediated-multi-llm.pdf' | relative_url }}" target="_blank">PDF</a>
+          <a href="{{ '/assets/pdf/fm-mrs-iros-2026/slides/verifier-mediated-multi-llm.pdf' | relative_url }}" target="_blank">Slides</a>
+        </span>
       </li>
   </ol>
 </div>
